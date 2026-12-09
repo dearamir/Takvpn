@@ -5,7 +5,7 @@ plugins {
 
 val appVersionCode = (project.findProperty("appVersionCode") as String?)?.toIntOrNull() ?: 1
 val appVersionName = (project.findProperty("appVersionName") as String?) ?: "1.0"
-val xrayCoreVersion = (project.findProperty("xrayCoreVersion") as String?) ?: "26.11.9"
+val xrayCoreVersion = (project.findProperty("xrayCoreVersion") as String?) ?: "26.12.2"
 
 android {
     namespace = "com.takvpn.app"
